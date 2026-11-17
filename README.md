@@ -21,7 +21,7 @@ mywpp syncdji         # importa fotos/vídeos novos do DJI Album do celular via 
 ## Estado
 
 - Fila embaralhada e persistida: `~/.local/share/hypr-wallpaper-order` (reembaralha só quando o
-  conjunto de arquivos em `~/Imagens/wallpapers` muda)
+  conjunto de arquivos em `~/midias/wallpapers` muda)
 - Índice atual: `~/.local/share/hypr-wallpaper-idx`
 - Lock para serializar `next`/`delete`/`boot`: `~/.local/share/hypr-wallpaper.lock`
 - Blacklist do sync-dji (arquivos que não devem ser reimportados): `~/.local/share/dji-sync/deleted.txt`

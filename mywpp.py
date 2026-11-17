@@ -18,8 +18,8 @@ import time
 from contextlib import contextmanager
 from pathlib import Path
 
-WALLPAPER_DIR = Path.home() / "Imagens" / "wallpapers"
-VIDEO_DIR = Path.home() / "Imagens" / "videos_drone"
+WALLPAPER_DIR = Path.home() / "midias" / "wallpapers"
+VIDEO_DIR = Path.home() / "midias" / "VideosDrone"
 DJI_STATE_DIR = Path.home() / ".local" / "share" / "dji-sync"
 BLACKLIST = DJI_STATE_DIR / "deleted.txt"
 
